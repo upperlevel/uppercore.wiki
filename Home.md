@@ -18,11 +18,7 @@ Just add this to your "pom.xml":
    <groupId>xyz.upperlevel.uppercore</groupId>
    <artifactId>uppercore</artifactId>
    <version>1.0-SNAPSHOT</version>
+   <scope>provided</scope>
 </dependency>
 ```
-
-## Features
-
-* Scoreboard API
-* Gui API
-* Hotbar API
+Remember that to have your plugin which depends on Uppercore working, you must have the Uppercore jar in your server.
