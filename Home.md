@@ -1,4 +1,16 @@
-Uppercore is Upperlevel's plugin core. It contains many APIs such as for scoreboards, hotbars, GUIs, sounds, particles and so on.
+Uppercore is Upperlevel's plugin core. It contains many APIs such as for scoreboards, hotbars, GUIs, sounds, particles and so on. Let's list them all:
+
+# Features
+* Board API
+* Hotbar API
+* GUI API
+* Sounds API
+* Particles API
+* Commands API (+ commands args API)
+* Scripts API
+* Placeholders API
+* Database API
+* + many utility classes
 
 # Server operator side
 Uppercore have been though to be useful just for developers, then it has not many features if used as a common plugin.
@@ -22,14 +34,3 @@ Just add this to your "pom.xml":
 </dependency>
 ```
 Remember that to have your plugin which depends on Uppercore working, you must have the Uppercore jar in your server.
-### All its features
-* Board API
-* Hotbar API
-* GUI API
-* Sounds API
-* Particles API
-* Commands API (+ commands args API)
-* Scripts API
-* Placeholders API
-* Database API
-* + many utility classes
