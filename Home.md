@@ -10,7 +10,9 @@ Uppercore is Upperlevel's plugin core. It contains many APIs such as for scorebo
 * Scripts API
 * Placeholders API
 * Database API
-* + many utility classes
+* Config API
+* Economy API
+* and many utility classes
 
 # Server operator side
 Uppercore have been though to be useful just for developers, then it has not many features if used as a common plugin.
