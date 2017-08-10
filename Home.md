@@ -11,7 +11,7 @@ Uppercore's commands have the only functionality to debug or analyze its APIs, t
 On the developer side, there are plenty of useful APIs and features you can use, discover them in this wiki. Uppercore's APIs permits you to make 100% config-customizable plugins (guis, hotbars, boards, sounds or whatever) in a really user-friendly way.
 
 ### Depend on Uppercore
-**We will deploy it on maven central, the repo will be:**
+Just add this to your "pom.xml":
 ```xml
 <dependency>
    <groupId>xyz.upperlevel.uppercore</groupId>
