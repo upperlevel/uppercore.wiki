@@ -1,12 +1,12 @@
 Uppercore is Upperlevel's plugin core. It contains many APIs such as for scoreboards, hotbars, GUIs, sounds, particles and so on.
 
-## Server operator side
+# Server operator side
 ### Installation
 Uppercore does not need a particular installation, just copy and paste it in the server "plugins" folder and it will work fine.
 ### Commands and permissions
 Each Uppercore's "API" (functionality) is provided of commands to analyze and debug it. All permissions registered are associated to commands. You can find all here.
 
-## Developer side
+# Developer side
 
 On the developer side, there are plenty of useful APIs and features you can use, discover them in this wiki. Uppercore's APIs permits you to make 100% config-customizable plugins (guis, hotbars, boards, sounds or whatever) in a really user-friendly way.
 
