@@ -22,3 +22,14 @@ Just add this to your "pom.xml":
 </dependency>
 ```
 Remember that to have your plugin which depends on Uppercore working, you must have the Uppercore jar in your server.
+### All its features
+* Board API
+* Hotbar API
+* GUI API
+* Sounds API
+* Particles API
+* Commands API (+ commands args API)
+* Scripts API
+* Placeholders API
+* Database API
+* + many utility classes
