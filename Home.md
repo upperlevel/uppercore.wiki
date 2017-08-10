@@ -3,9 +3,9 @@ Uppercore is Upperlevel's plugin core. It contains many APIs such as for scorebo
 # Server operator side
 Uppercore have been though to be useful just for developers, then it has not many features if used as a common plugin.
 ### Installation
-Uppercore does not need a particular installation, just copy and paste it in the server "plugins" folder and it will work fine.
+It does not need a particular installation, just copy and paste it in the server "plugins" folder and it will work fine.
 ### Commands and permissions
-Uppercore's commands have the only functionality to debug or analyze its APIs, then it's suggested them to be used only by server administrators. All permissions registered are associated to commands. You can find all here.
+Its commands have the only functionality to debug or analyze its APIs, then it's suggested them to be used only by server administrators. All permissions registered are associated to commands. You can find all here.
 
 # Developer side
 
