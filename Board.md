@@ -1,4 +1,4 @@
-The Vanilla Minecraft scoreboard was though to have each line associated to a player, to display his name and score. However, most of times, you might want to have custom lines with any message detached from the player. This thing is really difficult to do with the Bukkit API and for this purpose, we created this API that helps you to make scoreboards with a really user-friendly approach and avoids you banging your head on the desk.
+The Vanilla Minecraft scoreboard was thought to have each line associated to a player, to display his name and score. However, most of times, you might want to have custom lines with any message detached from the player. This thing is really difficult to do with the Bukkit API and for this purpose, we created this API that helps you to make scoreboards with a really user-friendly approach and avoids you banging your head on the desk.
 
 # Tutorial
 
