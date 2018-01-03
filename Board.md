@@ -34,5 +34,5 @@ view.update();
 ```
 This method will call your `getTitle(Player)` and `getLines(Player)` that you've defined in your board.
 
-## Edit line in certain board positions
+## Edit lines in certain board positions
 You can't, you generally don't want to do it. If you have to, you may create another board.
