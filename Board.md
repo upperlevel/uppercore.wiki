@@ -34,5 +34,7 @@ view.update();
 ```
 This method will call your `getTitle(Player)` and `getLines(Player)` that you've defined in your board.
 
-## Edit lines in certain board positions
+
+***
+That's great but how do I set a line in a specified position?
 You can't, you generally don't want to do it. If you have to, you may create another board.
