@@ -1,4 +1,4 @@
-Make a scoreboard with Spigot Api is a pain, but with this util all will be simpler.
+Make a scoreboard with Spigot Api is a pain, but with the Board Api all will be simpler.
 
 ## Create a board:
 ```java
