@@ -16,6 +16,6 @@ Foreach gettable type, there are three types of getters in the Config interface:
 
 | Getter type | Description |
 | --- | --- |
-| getType(String key) | Gets the element of type "T" at the key, if not found returns null or default value if primitive. |
-| getType(String key, Object def) | Gets the element of type "T" at the key, if not found returns the default value passed. |
-| getTypeRequired(String key) | Gets the element of type "T" at the key, if not found throws a `RequiredPropertyNotFoundException`. |
+| getT(String key) | Gets the element of type "T" at the key, if not found returns null or default value if primitive. |
+| getT(String key, Object def) | Gets the element of type "T" at the key, if not found returns the default value passed. |
+| getTRequired(String key) | Gets the element of type "T" at the key, if not found throws a `RequiredPropertyNotFoundException`. |
