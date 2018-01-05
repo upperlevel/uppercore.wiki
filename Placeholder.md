@@ -48,7 +48,7 @@ PlaceholderRegistry registry = PlaceholderRegistry.create()
 
 ## Creating PlaceholderManagers
 What if you want to add support to a placeholder mod different than (and I hope better than) PlaceholderAPI?
-<br>Just override `BasePlaceholderManager` and define how to get the placeholders overriding the `find` method and replace your manager to the default one by using `PlaceholderUtil.setManager(new MyPlaceholderManager());` and... that's it! (warning: it can have effect on the already present placehodler resolution)
+<br>Just override `BasePlaceholderManager` and define how to get the placeholders overriding the `find` method and hook your custom manager by listening to the `PlaceholderManagerHookEvent` and adding your manager.
 
 ## Fallback custom placeholders
 Even when no supported API is found we support some really basic custom placeholders, here's a list:
