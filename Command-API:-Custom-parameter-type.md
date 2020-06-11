@@ -6,6 +6,7 @@ A ParameterHandler is composed of a `Parser` and a `Prompter`. The parser is the
 Registering a new type is simple:
 ```java
 ParameterHandler.register(
+        // The classes to use this ParameterHandler for.
         Collections.singletonList(QuakeArena.class),
         // Parser
         args -> {
