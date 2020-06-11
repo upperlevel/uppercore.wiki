@@ -53,10 +53,13 @@ More, you'll also notice that there's a child command that has been automaticall
 # Function-based
 The other approach you can have with Uppercore's command-api, is using functions.
 
-In this case every class can be a container for commands but is required for the command-functions to be annotated with `@AsCommand`, like the following:
+In this case, every class can be a container for commands but is required for the command-functions to be annotated with `@AsCommand`, like the following:
 ```java
 public class QuakeCommands {
-    @AsCommand(description = "Displays the version.")
+    @AsCommand(
+        description = "Displays the version.",
+        aliases = {"v"}
+    )
     public void version(CommandSender sender) {
         sender.sendMessage("Quakecraft 1.0");
     }
@@ -76,3 +79,27 @@ QuakeCommand cmd = new QuakeCommand();
 cmd.append(commands);
 CommandRegistry.register(cmd); // This will register /quake version, like above.
 ```
+
+### Parameters
+
+Command parameters are just function parameters! So if you have this command:
+```
+/quake create <arenaName>
+```
+
+All you have to do is create this function:
+```java
+@AsCommand(
+    description = "Creates an arena.",
+    sender = SenderType.PLAYER
+)
+public void create(Player player, String arenaName) {
+    // Does something to create the arena...
+    sender.sendMessage(ChatColor.GREEN + "Arena created!");
+}
+```
+
+Note we have specified the `SenderType` because we want only players to be available to run this command.
+
+
+
