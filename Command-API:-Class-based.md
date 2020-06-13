@@ -6,9 +6,14 @@ public class CreateArenaCommand extends Command {
     public CreateArenaCommand() {
         super("create");
 
-        setDescription("Creates a new arena with the given name."); // Sets the description that will be displayed in the help command.
-        setSenderType(SenderType.PLAYER); // Sets the senders that can execute this command.
-        addAliases("c");  // Sets an alias for the command.
+        // Sets the description that will be displayed in the help command.
+        setDescription("Creates a new arena with the given name."); 
+
+        // Sets the senders that can execute this command.
+        setSenderType(SenderType.PLAYER); 
+
+        // Sets an alias for the command.
+        addAliases("c");
     }
 
     @Override
