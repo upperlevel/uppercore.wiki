@@ -1,3 +1,5 @@
+# Function-based
+
 The same result achieved in the Class-based wiki-page can be obtained using the function-based approach.
 Specifically, this is useful if you have one node command and many children that belong to it.
 
@@ -53,6 +55,35 @@ After registering QuakeCommand as we did before, we'll obtain the following comm
 /quake delete <arena>
 ```
 
+### `@WithOptional`
+There are some commands where a parameter could be optional. For example:
+```
+/give <item> <amount> [player]
+```
+If the player isn't specified the plugin must assume the player wants to give the item to himself. How do we achieve that with the command-api?
+```java
+@AsCommand(
+        description = "Gives the specified item to a player."
+        sender = SenderType.PLAYER,
+)
+public void give(Player sender, Material item, int amount, @WithOptional String player) {
+    if (player == null) {
+        player = sender.getName();
+    }
+    Player target = Bukkit.getPlayer(player);
+    // (...)
+    sender.sendMessage(GREEN + "Item sent to: " + target.getName());
+    if (target != sender) {
+        sender.sendMessage(GREEN + "You received an item from: " + sender.getName());
+    }
+}
+```
+If the player isn't specified the plugin sets the optional parameter to the default value.
+
+
+***
+
+
 ### Function-based is better than Class-based
 
 Using this approach is more powerful than creating classes, here some advantages:
@@ -67,6 +98,6 @@ By itself, Uppercore supports the following types of parameters:
 * Primitives: boolean, char, byte, float, double, short, int, long, String, String[].
 * Some Bukkit's utils: Color, Enchantment, Material, Sound, Vector
 
-It is also possible to include your own parameter parsers.
+It is also possible to include your own parameter parser.
 
 
