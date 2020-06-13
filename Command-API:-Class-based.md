@@ -54,3 +54,8 @@ Finally, we have to register `quake` as a root Bukkit's command:
 ```java
 CommandRegistry.register(new QuakeCommand());
 ```
+
+## `HelpCommand`
+
+Along with /quake create <arena> you'll probably notice another command has been generated. The help command.
+It is automatically added within every node command and its features can be defined in the uppercore.yml config.
