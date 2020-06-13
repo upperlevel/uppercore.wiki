@@ -1,8 +1,8 @@
 The Board API provides a system to wrap the Bukkit's Scoreboard. It has different layers going from a simple wrapper to the concept of a BoardModel, with placeholders, and that can be also loaded from config. 
 
-## Simple wrapper
+## Simply wrapping Bukkit's scoreboard
 
-The Board class is actually a wrapper to the Bukkit's scoreboard. Let's take a look:
+If you just need to wrap Bukkit's scoreboard you may just want to use the Board class. Here's how:
 
 ```java
 public void setBoard(Player player) {
