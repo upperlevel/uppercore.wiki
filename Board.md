@@ -2,6 +2,8 @@ The Board API provides a system to wrap the Bukkit's Scoreboard. It has differen
 
 ## Simple wrapper
 
+The Board class is actually a wrapper to the Bukkit's scoreboard. Let's take a look:
+
 ```java
 public void setBoard(Player player) {
     Board board = new Board();
@@ -64,3 +66,27 @@ Now we have to open the board to a given player and eventually update the board 
 ```
 
 This is also the way we handle boards among different phases in our minigames.
+
+## Board from config
+
+Uppercore provides the SimpleBoardModel which is a built-in implementation of the BoardModel. It is really useful specifically if you have scoreboards that don't vary the number of lines dynamically and that relies on placeholders.
+
+The SimpleBoardModel is used the same as the BoardModel, seen above.
+
+To load it from a configuration issue:
+```java
+SimpleBoardModel awfulBoard = config.getRequired("awful-board", SimpleBoardModel.class);
+```
+
+How the scoreboard should look like in the YML file:
+```yml
+awful-board:
+  title: '&eAn awful board'
+  lines:
+    - 'Countdown: %countdown%'
+    - 'Owner: %player_name%'
+```
+
+#### Note
+When opening/updating the board if you use PlaceholderRegistry.def() you'll see the %countdown% placeholder left unresolved. Thus, you need to create your own PlaceholderRegistry that defines it.
+
