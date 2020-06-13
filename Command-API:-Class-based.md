@@ -1,5 +1,3 @@
-# Class-based
-
 Let's say we want to create the `/quake create <arena>` command using the class-based command-api approach.
 
 First, we make the class for `create <arena>`:
