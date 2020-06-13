@@ -14,7 +14,10 @@ public class QuakeArenaCommands {
             aliases = {"c"},
             sender = SenderType.PLAYER
     )
-    public void create(Player player, String arena) { // Automatically handles the <arena> parameter.
+    // The command name will be the same as the function name.
+    // - The first parameter must be a CommandSender implementation according to the SenderType.
+    // - The usage of the command goes from the second parameter onwards.
+    public void create(Player player, String arena) {
         // (...) Does some stuff to actually create the arena...
         player.sendMessage(GREEN + "Arena created.");
     }
