@@ -1,9 +1,15 @@
 The same result achieved in the Class-based wiki-page can be obtained using the function-based approach.
 Specifically, this is useful if you have one node command and many children that belong to it.
 
-Here's an example:
+For example, say we need to create these commands:
+```
+/quake create <arena>
+/quake delete <arena>
+```
+
+Then, within **any** class, we can define them this way. Every command takes a function marked with @AsCommand.
 ```java
-public class QuakeArenaCommands {
+public class QuakeArenaCommands { // Could be any class you'd like.
     // ================================================================================
     // create <arena>
     // ================================================================================
@@ -50,11 +56,7 @@ public class QuakeCommand extends NodeCommand {
 }
 ```
 
-After registering QuakeCommand as we did before, we'll obtain the following commands:
-```
-/quake create <arena>
-/quake delete <arena>
-```
+Finally, we have to register QuakeCommand the same as we did before.
 
 ### `@WithOptional`
 There are some commands where a parameter could be optional. For example:
