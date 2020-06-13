@@ -1,5 +1,3 @@
-# Function-based
-
 The same result achieved in the Class-based wiki-page can be obtained using the function-based approach.
 Specifically, this is useful if you have one node command and many children that belong to it.
 
