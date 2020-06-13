@@ -3,7 +3,7 @@
 * [Command](https://github.com/upperlevel/uppercore/wiki/Command-API:-Function-based)
   * [Class based](https://github.com/upperlevel/uppercore/wiki/Command-API:-Class-based)
   * [Function based](https://github.com/upperlevel/uppercore/wiki/Command-API:-Function-based)
-  * [Function based: Parameter types](https://github.com/upperlevel/uppercore/wiki/command-api:-custom-parameters-types)
+    * [Parameter types](https://github.com/upperlevel/uppercore/wiki/command-api:-custom-parameters-types)
 * [Config](https://github.com/upperlevel/uppercore/wiki/Config)
 * [Placeholder](https://github.com/upperlevel/uppercore/wiki/Placeholder)
 * [Script](https://github.com/upperlevel/uppercore/wiki/Script)
