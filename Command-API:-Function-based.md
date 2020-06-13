@@ -47,6 +47,12 @@ public class QuakeCommand extends NodeCommand {
 }
 ```
 
+After registering QuakeCommand as we did before, we'll obtain the following commands:
+```
+/quake create <arena>
+/quake delete <arena>
+```
+
 ### Function-based is better than Class-based
 
 Using this approach is more powerful than creating classes, here some advantages:
