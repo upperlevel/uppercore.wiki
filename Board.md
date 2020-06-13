@@ -67,7 +67,7 @@ Now we have to open the board to a given player and eventually update the board 
 
 This is also the way we handle boards among different phases in our minigames.
 
-## Board from config
+## Board model from config
 
 Uppercore provides the SimpleBoardModel which is a built-in implementation of the BoardModel. It is really useful specifically if you have scoreboards that don't vary the number of lines dynamically and that relies on placeholders.
 
