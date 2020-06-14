@@ -1,4 +1,4 @@
-* [Usage](https://github.com/upperlevel/uppercore/wiki/Usage)
+* [Usage](https://github.com/upperlevel/uppercore/wiki/Home)
 * [Board](https://github.com/upperlevel/uppercore/wiki/Board)
 * [Command](https://github.com/upperlevel/uppercore/wiki/Command-API:-Function-based)
   * [Class based](https://github.com/upperlevel/uppercore/wiki/Command-API:-Class-based)
