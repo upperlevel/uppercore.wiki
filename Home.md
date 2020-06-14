@@ -1,3 +1,5 @@
+# Usage
+
 Using Uppercore requires several steps: installation, depending, and hooking.
 
 ## Installation
