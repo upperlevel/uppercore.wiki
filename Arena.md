@@ -1,0 +1,1 @@
+We've decided not to describe yet the arena-api since it'll probably be improved to be as general as possible for any type of need.
