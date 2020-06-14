@@ -1,4 +1,5 @@
 * [Usage](https://github.com/upperlevel/uppercore/wiki/Home)
+* [Arena](https://github.com/upperlevel/uppercore/wiki/Arena)
 * [Board](https://github.com/upperlevel/uppercore/wiki/Board)
 * [Command](https://github.com/upperlevel/uppercore/wiki/Command-API:-Function-based)
   * [Class based](https://github.com/upperlevel/uppercore/wiki/Command-API:-Class-based)
